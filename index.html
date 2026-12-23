@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="عيادة الابتسامة — نموذج توضيحي لموقع عيادة أسنان. للعرض فقط.">
+    <meta name="description" content="عيادة النور — نموذج توضيحي لموقع عيادة أسنان. للعرض فقط.">
     <meta name="theme-color" content="#0ea5e9">
     <meta http-equiv="Content-Security-Policy"
           content="default-src 'self';
@@ -15,23 +15,9 @@
                    form-action 'none';
                    object-src 'none'">
 
-    <!-- ⚠️ نموذج توضيحي — DEMO SITE ⚠️
-         جميع البيانات التالية placeholders آمنة قانونياً:
-         - اسم العيادة: "عيادة الابتسامة" (اسم عام غير مسجّل)
-         - الواتساب: "200000000000" (placeholder واضح — لن يرسل فعلياً)
-         - الإيميل: "info@example.com" (RFC 2606 — محجوز رسمياً للـ demos)
-         - العنوان: "١٢٣ شارع المثال، القاهرة، مصر" (مثال)
-         - الطبيب: "د. [اسم الطبيب]" (placeholder)
-         - الصورة: Unsplash (عام)
-         
-         لتفعيل الموقع الحقيقي:
-         1. افتح js/main.js → غيّر WHATSAPP_NUMBER للرقم الحقيقي + IS_DEMO = false
-         2. حدّث الإيميل والعنوان والطبيب في هذا الملف
-         3. استبدل صورة Unsplash بصورة العيادة الحقيقية
-         4. احذف demo-banner (البحث عن "demo-banner" في هذا الملف)
-    -->
+    <!-- Demo design sample for a fictional clinic. Booking opens WhatsApp with the number set in assets/js/main.js. -->
 
-    <title>عيادة الابتسامة</title>
+    <title>عيادة النور</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,14 +31,14 @@
     {
       "@context": "https://schema.org",
       "@type": "Dentist",
-      "name": "عيادة الابتسامة (نموذج توضيحي)",
+      "name": "عيادة النور (نموذج توضيحي)",
       "description": "نموذج توضيحي لموقع عيادة أسنان — للعرض فقط، البيانات غير حقيقية.",
       "telephone": "+200000000000",
       "email": "info@example.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "١٢٣ شارع المثال",
-        "addressLocality": "القاهرة",
+        "streetAddress": "٦ أكتوبر",
+        "addressLocality": "الجيزة",
         "addressCountry": "EG"
       },
       "openingHoursSpecification": [
@@ -60,7 +46,7 @@
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
           "opens": "10:00",
-          "closes": "22:00"
+          "closes": "20:00"
         }
       ]
     }
@@ -76,7 +62,7 @@
 
             <a class="navbar-brand" href="#home">
                 <span class="brand-icon"><i class="fas fa-tooth"></i></span>
-                <span class="brand-text">عيادة الابتسامة</span>
+                <span class="brand-text">عيادة النور</span>
             </a>
 
             <button class="navbar-toggler menu-toggle-btn" type="button"
@@ -102,7 +88,7 @@
     <!-- Demo Banner -->
     <div class="demo-banner" role="note">
         <i class="fas fa-info-circle"></i>
-        نموذج توضيحي — جميع البيانات (الاسم، الرقم، العنوان) للعرض فقط وغير حقيقية. الفورم لا يُرسل فعلياً.
+        نموذج تصميم — الآراء والأسماء توضيحية
     </div>
 
     <!-- Sidebar (Offcanvas) -->
@@ -112,7 +98,7 @@
         <div class="offcanvas-header">
             <h5 class="offcanvas-title" id="mobileMenuLabel">
                 <span class="brand-icon"><i class="fas fa-tooth"></i></span>
-                عيادة الابتسامة
+                عيادة النور
             </h5>
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="إغلاق"></button>
         </div>
@@ -141,10 +127,10 @@
             <div class="row align-items-center g-5">
                 <div class="col-lg-6">
                     <h1 class="hero-title">
-                        ابتسامتك تبدأ من <span class="text-accent">عيادة الابتسامة</span>
+                        علاج بدون ألم، <span class="text-accent">ومواعيد في نفس اليوم</span>
                     </h1>
                     <p class="hero-sub">
-                        رعاية أسنان شاملة بأحدث التقنيات وفريق متخصص.
+                        عيادة النور في ٦ أكتوبر، الجيزة. الكشف ١٥٠ جنيه، والحجز في دقيقة.
                     </p>
                     <a href="#booking" class="btn btn-book btn-lg">
                         <i class="fas fa-calendar-check"></i> احجز موعدك الآن
@@ -174,6 +160,7 @@
                             <div class="service-icon"><i class="fas fa-align-center"></i></div>
                             <h3>تقويم الأسنان</h3>
                             <p>حلول تقويم حديثة لابتسامة متناسقة.</p>
+                            <p class="mt-3"><strong class="text-accent">من ٨٠٠٠ جنيه</strong></p>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-3">
@@ -181,13 +168,15 @@
                             <div class="service-icon"><i class="fas fa-tooth"></i></div>
                             <h3>حشو الأسنان</h3>
                             <p>حشوات تجميلية بلون الأسنان الطبيعي.</p>
+                            <p class="mt-3"><strong class="text-accent">من ٦٠٠ جنيه</strong></p>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-3">
                         <article class="service-card">
-                            <div class="service-icon"><i class="fas fa-sparkles"></i></div>
+                            <div class="service-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
                             <h3>تنظيف الأسنان</h3>
                             <p>تنظيف عميق وتبييض لابتسامة أكثر إشراقاً.</p>
+                            <p class="mt-3"><strong class="text-accent">٤٠٠ جنيه</strong></p>
                         </article>
                     </div>
                     <div class="col-md-6 col-lg-3">
@@ -195,6 +184,7 @@
                             <div class="service-icon"><i class="fas fa-plus-circle"></i></div>
                             <h3>زراعة الأسنان</h3>
                             <p>حلول دائمة ومتينة لاستعادة وظيفة المضغ.</p>
+                            <p class="mt-3"><strong class="text-accent">من ١٢٠٠٠ جنيه</strong></p>
                         </article>
                     </div>
                 </div>
@@ -208,11 +198,8 @@
                     <div class="doctor-avatar" aria-hidden="true">
                         <i class="fas fa-user-md"></i>
                     </div>
-                    <h2 class="doctor-name">د. [اسم الطبيب]</h2>
-                    <p class="doctor-bio">
-                        طبيب أسنان بخبرة تزيد عن 15 عاماً في مختلف تخصصات طب الأسنان.
-                        حاصل على شهادات معتمدة في تقويم وزراعة الأسنان من جامعات دولية.
-                    </p>
+                    <h2 class="doctor-name">د. سارة عبد الرحمن</h2>
+                    <p class="doctor-bio">ماجستير طب أسنان، ١٢ سنة خبرة</p>
                 </div>
             </div>
         </section>
@@ -222,7 +209,7 @@
             <div class="container">
                 <div class="section-head">
                     <h2 class="section-title">آراء مرضانا</h2>
-                    <p class="section-sub">تجارب حقيقية من مرضى العيادة (نصوص توضيحية)</p>
+                    <p class="section-sub">آراء توضيحية من نموذج التصميم</p>
                 </div>
 
                 <div class="row g-4">
@@ -276,7 +263,7 @@
                             <div class="info-icon"><i class="fas fa-clock"></i></div>
                             <h3>ساعات العمل</h3>
                             <ul class="hours-list">
-                                <li><span>السبت - الخميس</span><span>10:00 ص — 10:00 م</span></li>
+                                <li><span>السبت - الخميس</span><span>10:00 ص — 8:00 م</span></li>
                                 <li><span>الجمعة</span><span class="closed">مغلق</span></li>
                             </ul>
                         </div>
@@ -285,8 +272,8 @@
                         <div class="info-card">
                             <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
                             <h3>العنوان</h3>
-                            <p class="address-text">١٢٣ شارع المثال، القاهرة، مصر</p>
-                            <a href="https://maps.google.com/?q=Example+Street+Cairo"
+                            <p class="address-text">٦ أكتوبر، الجيزة</p>
+                            <a href="https://maps.google.com/?q=6th+of+October+City,+Giza,+Egypt"
                                target="_blank" rel="noopener noreferrer" class="map-link">
                                 فتح في خرائط Google <i class="fas fa-external-link-alt"></i>
                             </a>
@@ -362,10 +349,10 @@
         <div class="container">
             <div class="footer-brand">
                 <span class="brand-icon"><i class="fas fa-tooth"></i></span>
-                عيادة الابتسامة
+                عيادة النور
             </div>
             <p class="footer-copy">
-                &copy; <span id="footerYear">2026</span> عيادة الابتسامة — نموذج توضيحي. جميع الحقوق محفوظة.
+                &copy; <span id="footerYear">2026</span> عيادة النور — نموذج توضيحي. جميع الحقوق محفوظة.
             </p>
             <p class="footer-disclaimer">
                 <i class="fas fa-info-circle"></i>

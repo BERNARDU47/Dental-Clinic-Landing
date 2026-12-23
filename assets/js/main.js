@@ -1,10 +1,8 @@
 /**
- * عيادة الابتسامة — main.js
+ * عيادة النور — main.js
  *
- * DEMO MODE:
- *   IS_DEMO = true → form validates but does NOT open WhatsApp.
- *   Shows a clear message explaining it's a demo.
- *   To enable real booking: set IS_DEMO = false AND replace WHATSAPP_NUMBER.
+ * IS_DEMO = false → the form validates and opens WhatsApp with a ready message.
+ * Set IS_DEMO = true to demo the validation without opening WhatsApp.
  *
  * - Booking form: validates 4 fields (name, phone, service, date).
  * - Sidebar (offcanvas): closes on link click, resize, hash change.
@@ -12,9 +10,9 @@
  */
 "use strict";
 
-/* ⚠️ CONFIG — REPLACE BEFORE GOING LIVE ⚠️ */
-const WHATSAPP_NUMBER = "200000000000"; // placeholder — will not send
-const IS_DEMO = true;                    // set to false after replacing number
+/* CONFIG */
+const WHATSAPP_NUMBER = "201210926952"; // clinic WhatsApp number, international format
+const IS_DEMO = false;                   // demo mode off — booking opens WhatsApp
 
 /* ============================================
    Booking form — validation
@@ -55,7 +53,7 @@ function clearFieldValidity(input) {
 
 function buildWhatsAppMessage(data) {
     return (
-        `مرحباً، أود حجز موعد في عيادة الابتسامة:\n` +
+        `مرحباً، أود حجز موعد في عيادة النور:\n` +
         `الاسم: ${data.name}\n` +
         `الهاتف: ${data.phone}\n` +
         `الخدمة: ${data.service}\n` +
@@ -69,10 +67,7 @@ function openWhatsApp(data) {
     }
     const encoded = encodeURIComponent(buildWhatsAppMessage(data));
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
-    const popup = window.open(url, "_blank", "noopener,noreferrer");
-    if (!popup) {
-        window.location.href = url;
-    }
+    window.open(url, "_blank", "noopener,noreferrer");
     return { ok: true };
 }
 
@@ -102,20 +97,12 @@ function handleBookingSubmit(event) {
         return;
     }
 
-    const result = openWhatsApp({
+    openWhatsApp({
         name: nameInput.value.trim(),
         phone: phoneInput.value.trim(),
         service: serviceInput.value,
         date: dateInput.value
     });
-
-    if (!result.ok && result.reason === "demo") {
-        statusEl.textContent =
-            "هذا نموذج توضيحي — الفورم يعمل لكن لا يرسل فعلياً. " +
-            "استبدل WHATSAPP_NUMBER في js/main.js وغيّر IS_DEMO إلى false لتفعيل الحجز.";
-        statusEl.className = "form-status is-warning";
-        return;
-    }
 
     statusEl.textContent = "جاري فتح واتساب...";
     statusEl.className = "form-status is-success";
