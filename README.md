@@ -2,7 +2,7 @@
 
 A single-page landing site for a dental clinic, in Arabic with a right-to-left layout. Built as a design sample for small-business websites.
 
-**Live:** https://bernardu47.github.io/Dental-Clinic-Landing/
+**[Live (GitHub Pages)](https://bernardu47.github.io/Dental-Clinic-Landing/)** 
 
 ## What's on the page
 
