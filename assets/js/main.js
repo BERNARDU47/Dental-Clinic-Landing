@@ -11,7 +11,7 @@
 "use strict";
 
 /* CONFIG */
-const WHATSAPP_NUMBER = "201210926952"; // clinic WhatsApp number, international format
+const WHATSAPP_NUMBER = "201*********"; // clinic WhatsApp number, international format
 const IS_DEMO = false;                   // demo mode off — booking opens WhatsApp
 
 /* ============================================
