@@ -12,7 +12,7 @@
 
 /* CONFIG */
 const WHATSAPP_NUMBER = "201000000000"; // clinic WhatsApp number, international format
-const IS_DEMO = false;                   // demo mode off — booking opens WhatsApp
+const IS_DEMO = true;                   // demo mode off — booking opens WhatsApp
 
 /* ============================================
    Booking form — validation
@@ -104,7 +104,7 @@ function handleBookingSubmit(event) {
         date: dateInput.value
     });
 
-    statusEl.textContent = "جاري فتح واتساب...";
+    statusEl.textContent = "Nothing Found";
     statusEl.className = "form-status is-success";
 
     form.reset();
