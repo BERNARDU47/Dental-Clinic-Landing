@@ -1,46 +1,29 @@
-# Dental Clinic Landing
+# Dental Clinic Landing Page
 
-Arabic RTL landing page for a dental clinic. Built with HTML, CSS, vanilla JavaScript, and Bootstrap 5 (RTL).
+A single-page landing site for a dental clinic, in Arabic with a right-to-left layout. Built as a design sample for small-business websites.
 
-**Live:** https://bernardu47.github.io/dental-clinic-landing/
+**Live:** https://bernardu47.github.io/Dental-Clinic-Landing/
 
-> ⚠️ **Demo only** — all data (name, phone, address, doctor) is placeholder. The booking form does not send anything.
+## What's on the page
 
-## Features
+- Hero with a booking call to action
+- Four services with starting prices
+- Doctor introduction
+- Patient reviews
+- Opening hours and location with a map link
+- Booking form with client-side validation that opens a WhatsApp message
+- Mobile menu, fully responsive from 390px up
 
-- Arabic RTL layout (Cairo font)
-- Sidebar offcanvas menu (Bootstrap 5)
-- Auto-highlighting nav links on scroll (IntersectionObserver)
-- Booking form with client-side validation → opens WhatsApp with pre-filled message
-- Privacy policy page
-- No backend, no database, no analytics, no cookies
+## Built with
 
-## Stack
+HTML5, CSS3, vanilla JavaScript, Bootstrap 5 (RTL), Font Awesome, Google Fonts (Cairo).
 
-- HTML5
-- CSS3 (mobile-first, CSS variables)
-- Vanilla JavaScript (ES6+)
-- Bootstrap 5.3 RTL (CDN)
-- Font Awesome 6 (CDN)
-- Google Fonts — Cairo
+## Running it locally
 
-## Run
+Open `index.html`, or serve the folder with the Live Server extension in VS Code.
 
-Open `index.html` directly, or serve with any static host.
+## Note
 
-## Files
+The clinic is fictional and the design sample is for demonstration. The name, phone number, reviews and prices are illustrative, and the form does not store anything.
 
-dental-clinic-landing/
-├── index.html
-├── privacy.html
-├── README.md
-├── .gitignore
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    └── img/
-        └── .gitkeep
-
-        
+---
